@@ -1,1 +1,3 @@
-# name
+# CeeCee / Max
+━╋━━ He/It/Any pronouns
+
